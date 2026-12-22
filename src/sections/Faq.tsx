@@ -73,17 +73,17 @@ export default function Faq() {
           <span style={{ fontFamily: '"Myriad Pro", "Segoe UI", sans-serif', fontSize: "0.75rem", fontWeight: 500, color: "#f5b700", letterSpacing: "0.2em" }}>
             RESOLVEMOS TUS DUDAS
           </span>
-          <h2 style={{ fontFamily: '"Myriad Pro", "Segoe UI", sans-serif', fontWeight: 700, fontSize: "clamp(2rem, 3.6vw, 3rem)", color: "#4a4a49", lineHeight: 1, marginTop: "0.6rem" }}>
+          <h1 style={{ fontFamily: '"Myriad Pro", "Segoe UI", sans-serif', fontWeight: 700, fontSize: "clamp(2rem, 3.6vw, 3rem)", color: "#4a4a49", lineHeight: 1, marginTop: "0.6rem" }}>
             PREGUNTAS FRECUENTES
-          </h2>
+          </h1>
         </div>
 
         <div className="max-w-3xl mx-auto space-y-10">
           {FAQ_GROUPS.map((group, gi) => (
             <div key={group.group}>
-              <h3 style={{ fontFamily: '"Myriad Pro", "Segoe UI", sans-serif', fontWeight: 700, fontSize: "0.85rem", color: "#173B66", letterSpacing: "0.18em", marginBottom: "0.75rem" }}>
+              <h2 style={{ fontFamily: '"Myriad Pro", "Segoe UI", sans-serif', fontWeight: 700, fontSize: "0.85rem", color: "#173B66", letterSpacing: "0.18em", marginBottom: "0.75rem" }}>
                 {group.group}
-              </h3>
+              </h2>
               <div className="divide-y" style={{ borderTop: "1px solid #eceae4", borderBottom: "1px solid #eceae4" }}>
                 {group.items.map((item, ii) => {
                   const id = gi * 10 + ii;

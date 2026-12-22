@@ -1,6 +1,15 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { STATS, TESTIMONIALS } from "@/data/content";
+import { createMetadata } from "@/lib/site";
 import equipo from "@/imports/equipo-en-obra.jpg";
+
+export const metadata: Metadata = createMetadata({
+  title: "Nosotros",
+  description:
+    "Somos un consorcio de ingenieros, arquitectos y especialistas en financiamiento y trámites que acompañan a tu familia hasta su casa propia.",
+  path: "/nosotros",
+});
 
 const PILLARS = [
   {

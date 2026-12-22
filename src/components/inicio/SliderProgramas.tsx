@@ -95,6 +95,9 @@ export default function SliderProgramas() {
 
   return (
     <section id="programas-destacados" className="relative bg-[#0d0f14]">
+      <h1 className="sr-only">
+        Consorcio Constructor: construcción de vivienda social y gestión de programas de vivienda en Perú
+      </h1>
       {/* Altura: primer viewport en escritorio (el header flota transparente encima) */}
       <div className="relative h-[88vh] min-h-[560px] lg:h-[100vh] lg:min-h-[640px]">
         <div
@@ -132,7 +135,7 @@ export default function SliderProgramas() {
                         >
                           {s.tag}
                         </span>
-                        <h1
+                        <h2
                           className="mt-4 text-white"
                           style={{
                             fontFamily: '"Myriad Pro", "Segoe UI", sans-serif',
@@ -142,7 +145,7 @@ export default function SliderProgramas() {
                           }}
                         >
                           {s.title}
-                        </h1>
+                        </h2>
                         <p
                           className="mt-4"
                           style={{

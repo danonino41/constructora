@@ -1,9 +1,11 @@
 import Contact from "@/sections/Contact";
+import { createMetadata } from "@/lib/site";
 
-export const metadata = {
-  title: "Contacto | Consorcio Constructor",
+export const metadata = createMetadata({
+  title: "Contacto",
   description: "Contáctanos y recibe orientación sin compromiso sobre tu proyecto de vivienda.",
-};
+  path: "/contacto",
+});
 
 export default function Contacto() {
   return (

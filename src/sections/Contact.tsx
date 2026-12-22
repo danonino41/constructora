@@ -269,10 +269,10 @@ export default function Contact() {
           {/* ---------- Columna izquierda: mensaje + datos de contacto ---------- */}
           <div>
             <span style={{ fontFamily: FONT, fontSize: "0.75rem", fontWeight: 500, color: "#f5b700", letterSpacing: "0.2em" }}>HABLEMOS</span>
-            <h2 style={{ fontFamily: FONT, fontWeight: 700, fontSize: "clamp(2.2rem, 4vw, 3.2rem)", color: "#4a4a49", lineHeight: 0.95, marginTop: "0.5rem" }}>
+            <h1 style={{ fontFamily: FONT, fontWeight: 700, fontSize: "clamp(2.2rem, 4vw, 3.2rem)", color: "#4a4a49", lineHeight: 0.95, marginTop: "0.5rem" }}>
               TU CASA PROPIA<br />EMPIEZA CON<br />
               <span style={{ color: "#f5b700" }}>UNA LLAMADA.</span>
-            </h2>
+            </h1>
             <p className="mt-6 text-muted-foreground" style={{ fontFamily: FONT, fontWeight: 400, lineHeight: 1.8, fontSize: "0.95rem" }}>
               Pedir asesoría es gratis y toma menos de un minuto. Cuéntanos qué necesitas y un asesor te orienta sin compromiso.
             </p>
@@ -376,7 +376,7 @@ export default function Contact() {
 
           {/* ---------- Columna derecha: formulario ---------- */}
           <div id="solicitud" className="p-6 sm:p-8 rounded-lg shadow-lg bg-white border border-gray-200 scroll-mt-28" style={{ borderTop: "4px solid #f5b700" }}>
-            <h3 style={{ fontFamily: FONT, fontWeight: 700, fontSize: "1.5rem", color: "#4a4a49", lineHeight: 1.1 }}>SOLICITA INFORMACIÓN</h3>
+            <h2 style={{ fontFamily: FONT, fontWeight: 700, fontSize: "1.5rem", color: "#4a4a49", lineHeight: 1.1 }}>SOLICITA INFORMACIÓN</h2>
             <p className="mt-1.5 mb-6" style={{ fontFamily: FONT, fontSize: "0.88rem", color: "#6b7480" }}>
               Solo escribe tu nombre; lo demás se responde con un clic.
             </p>

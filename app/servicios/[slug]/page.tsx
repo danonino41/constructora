@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
+import { createMetadata } from "@/lib/site";
 import SectionNav from "@/sections/SectionNav";
 import { SERVICIOS_DETALLE } from "@/data/servicios";
 
@@ -29,10 +30,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const s = SERVICIOS_DETALLE[slug];
   if (!s) return { title: "Servicio no encontrado" };
-  return {
-    title: `${s.heroTitle} | Servicios | Consorcio Constructor`,
+  return createMetadata({
+    title: `${s.heroTitle} | Servicios`,
     description: s.heroSub,
-  };
+    path: `/servicios/${slug}`,
+  });
 }
 
 export default async function ServicioDetalle({ params }: { params: Promise<{ slug: string }> }) {

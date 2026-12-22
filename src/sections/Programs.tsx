@@ -5,84 +5,17 @@ import {
   Check,
   ClipboardCheck,
   HardHat,
-  House,
   KeyRound,
-  Landmark,
   MessageCircle,
-  ShieldCheck,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { PROGRAMAS_DETALLE } from "@/data/programas";
+import { PROGRAMAS_VISUAL } from "@/data/programas-visual";
 import { STATS } from "@/data/content";
 
 import heroImg from "@/imports/casa-terminada-amarillo-angulo-superior.jpeg";
-import techoPropioImg from "@/imports/casa-terminada-amarillo-un-piso.jpeg";
-import reforzamientoImg from "@/imports/evidencia-avance.jpg";
-import miviviendaImg from "@/imports/casa de 2 pisos terminada.jpeg";
 
 const FONT = '"Myriad Pro", "Segoe UI", sans-serif';
-
-type ProgramaDestacado = {
-  slug: string;
-  order: string;
-  tag: string;
-  tagline: string;
-  image: string;
-  imageAlt: string;
-  imagePosition?: string;
-  badge: string;
-  icon: LucideIcon;
-  facts: { value: string; label: string }[];
-};
-
-const PROGRAMAS_DESTACADOS: ProgramaDestacado[] = [
-  {
-    slug: "techo-propio",
-    order: "01",
-    tag: "BONO DEL ESTADO",
-    tagline: "El bono que no se devuelve para tu primera vivienda.",
-    image: techoPropioImg.src,
-    imageAlt: "Vivienda terminada construida con el Bono Familiar Habitacional",
-    badge: "Bono Familiar Habitacional",
-    icon: House,
-    facts: [
-      { value: "S/ 3,715", label: "Tope de ingreso para compra" },
-      { value: "S/ 2,706", label: "Tope de ingreso para construcción" },
-      { value: "No se devuelve", label: "Es un subsidio del Estado" },
-    ],
-  },
-  {
-    slug: "reforzamiento",
-    order: "02",
-    tag: "SUBSIDIO NO REEMBOLSABLE",
-    tagline: "Protege tu casa y a tu familia frente a un sismo.",
-    image: reforzamientoImg.src,
-    imageAlt: "Obra de reforzamiento estructural con ingeniería certificada",
-    badge: "Refuerzo sísmico",
-    icon: ShieldCheck,
-    facts: [
-      { value: "Subsidio", label: "Financia el refuerzo estructural" },
-      { value: "No se devuelve", label: "No genera deuda" },
-      { value: "MVCS", label: "Proyecto inscrito y coordinado" },
-    ],
-  },
-  {
-    slug: "credito-mivivienda",
-    order: "03",
-    tag: "CRÉDITO HIPOTECARIO",
-    tagline: "Financia tu vivienda con el respaldo del Bono del Buen Pagador.",
-    image: miviviendaImg.src,
-    imageAlt: "Vivienda de dos pisos terminada con financiamiento MiVivienda",
-    badge: "Bono del Buen Pagador",
-    icon: Landmark,
-    facts: [
-      { value: "Hasta 90 %", label: "De financiamiento de la vivienda" },
-      { value: "Bono del Buen Pagador", label: "Reduce tu deuda si pagas puntual" },
-      { value: "Compra o construcción", label: "Elige la modalidad que necesitas" },
-    ],
-  },
-];
 
 const PASOS = [
   {
@@ -221,7 +154,7 @@ export default function Programs() {
             </div>
 
             <nav className="flex flex-wrap gap-2" aria-label="Ir a un programa">
-              {PROGRAMAS_DESTACADOS.map((programa) => {
+              {PROGRAMAS_VISUAL.map((programa) => {
                 const Icon = programa.icon;
                 return (
                   <a
@@ -241,7 +174,7 @@ export default function Programs() {
         </div>
       </section>
 
-      {PROGRAMAS_DESTACADOS.map((programa, index) => {
+      {PROGRAMAS_VISUAL.map((programa, index) => {
         const detalle = PROGRAMAS_DETALLE[programa.slug];
         const Icon = programa.icon;
         const imageLeft = index % 2 === 0;
@@ -388,7 +321,7 @@ export default function Programs() {
                   <th className="text-left p-5" style={{ width: "18%", borderBottom: "1px solid rgba(255,255,255,0.16)", fontFamily: FONT, fontSize: "0.68rem", fontWeight: 700, color: "#9fb0c6", letterSpacing: "0.14em" }}>
                     PROGRAMA
                   </th>
-                  {PROGRAMAS_DESTACADOS.map((programa) => {
+                  {PROGRAMAS_VISUAL.map((programa) => {
                     const Icon = programa.icon;
                     return (
                       <th key={programa.slug} className="text-left p-5" style={{ borderBottom: "1px solid rgba(255,255,255,0.16)" }}>
@@ -420,7 +353,7 @@ export default function Programs() {
                 ))}
                 <tr>
                   <th className="p-5" />
-                  {PROGRAMAS_DESTACADOS.map((programa) => (
+                  {PROGRAMAS_VISUAL.map((programa) => (
                     <td key={programa.slug} className="p-5">
                       <Link
                         href={`/programas/${programa.slug}`}

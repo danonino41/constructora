@@ -1,9 +1,18 @@
 import Link from "next/link";
+import type { Metadata } from "next";
 import { ArrowRight, BadgeCheck, CheckCircle2, ExternalLink, Wallet } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { PROGRAMAS_DETALLE } from "@/data/programas";
+import { createMetadata } from "@/lib/site";
 import SectionNav from "@/sections/SectionNav";
 import QualificationQuiz from "@/sections/QualificationQuiz";
+
+export const metadata: Metadata = createMetadata({
+  title: "Requisitos de programas de vivienda",
+  description:
+    "Requisitos, topes de ingreso y ahorro mínimo para postular al Bono Techo Propio, Crédito MiVivienda y Bono de Reforzamiento Estructural.",
+  path: "/requisitos",
+});
 
 const SECTIONS = [
   { id: "requisitos", label: "Requisitos por programa" },

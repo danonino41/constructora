@@ -43,6 +43,9 @@ export default function Services() {
 
   return (
     <>
+      <h1 className="sr-only">
+        Servicios de construcción, diseño y gestión de vivienda de Consorcio Constructor
+      </h1>
       <section
         className="relative isolate mt-[var(--header-h)] flex min-h-[calc(100svh_-_var(--header-h))] flex-col overflow-hidden"
         onTouchStart={onTouchStart}
@@ -81,12 +84,12 @@ export default function Services() {
                   SERVICIOS
                 </span>
 
-                <h1
+                <h2
                   className="mt-3 text-white"
                   style={{ fontFamily: FONT, fontWeight: 700, fontSize: "clamp(2.2rem, 4.4vw, 3.5rem)", color: "#ffffff", lineHeight: 1.02, letterSpacing: "0.01em", maxWidth: "42rem" }}
                 >
                   Construimos tu casa <span style={{ color: "#f5b700" }}>de principio a fin</span>
-                </h1>
+                </h2>
 
                 <p className="mt-6 max-w-2xl" style={{ fontFamily: FONT, fontWeight: 400, fontSize: "1.05rem", lineHeight: 1.8, color: "#e6ebf2" }}>
                   Diseñamos, gestionamos tu expediente y construimos con un solo equipo hasta la
@@ -129,7 +132,7 @@ export default function Services() {
                 </div>
               </>
             ) : slide === 1 ? (
-              <h1
+              <h2
                 className="mx-auto text-white"
                 style={{
                   fontFamily: FONT,
@@ -141,19 +144,19 @@ export default function Services() {
                 }}
               >
                 SERVICIOS<span style={{ color: "#f5b700" }}>.</span>
-              </h1>
+              </h2>
             ) : (
               <>
                 <span style={{ fontFamily: FONT, fontSize: "0.75rem", fontWeight: 700, color: "#f5b700", letterSpacing: "0.2em" }}>
                   SERVICIOS
                 </span>
 
-                <h1
+                <h2
                   className="mt-3 text-white"
                   style={{ fontFamily: FONT, fontWeight: 700, fontSize: "clamp(2.2rem, 4.4vw, 3.5rem)", lineHeight: 1.02, letterSpacing: "0.01em", maxWidth: "42rem" }}
                 >
                   Construimos contigo, <span style={{ color: "#f5b700" }}>paso a paso.</span>
-                </h1>
+                </h2>
 
                 <p className="mt-6 max-w-xl" style={{ fontFamily: FONT, fontWeight: 400, fontSize: "1.05rem", lineHeight: 1.8, color: "#e6ebf2" }}>
                   Diseño, trámites y obra con un equipo cercano que te explica todo sin letras

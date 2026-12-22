@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { ArrowLeft, ArrowRight, Layers, Ruler } from "lucide-react";
 import ModelCatalog from "@/components/proyectos/ModelCatalog";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
+import { createMetadata } from "@/lib/site";
 import { PROYECTOS_MODELOS, PROYECTOS_POR_SLUG } from "@/data/proyectos";
 
 const FONT = '"Myriad Pro", "Segoe UI", sans-serif';
@@ -16,12 +17,13 @@ export async function generateMetadata({ params }: { params: Promise<{ modelo: s
   const { modelo: slug } = await params;
   const modelo = PROYECTOS_POR_SLUG[slug];
 
-  if (!modelo) return { title: "Modelo no encontrado | Consorcio Constructor" };
+  if (!modelo) return { title: "Modelo no encontrado" };
 
-  return {
-    title: `${modelo.label} · ${modelo.title} | Consorcio Constructor`,
+  return createMetadata({
+    title: `${modelo.label} · ${modelo.title}`,
     description: modelo.desc,
-  };
+    path: `/proyectos/${slug}`,
+  });
 }
 
 function areaRange(areas: string[]) {
